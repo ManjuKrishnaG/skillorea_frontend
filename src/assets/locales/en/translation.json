@@ -1,0 +1,191 @@
+{
+  "syllabus": {
+    "viewqa": "View Q/A",
+    "bookback": "Book Back",
+    "mind2matter": "Mind 2 Matter",
+    "language": "Language",
+    "starttest":"Start Test",
+    "unit": "UNIT",
+    "pages": "Pages",
+    "chapters": "Chapters",
+    "attemptsRemaining": "Attempts Remaining",
+    "subject": "Subject",
+    "testDetails": "Test Details",
+    "startDateAndTime": "Start Date & Time",
+    "duration": "Duration",
+    "mins": "mins",
+    "attemptsLeft": "Attempts Left",
+     "attemptsleft": "attempts left",
+    "noofQuestions": "No. of Questions",
+    "questions": "Questions",
+    "startTest": "Start Test",
+    "live": "Live",
+    "makeTodyAwesome": "Make Today Awesome!",
+    "joinusdailyforpeaklearningsessions": "Join us daily for Peak Learning Sessions",
+    "getExclusiveRewardsduringthesePrimetimes": "Get Exclusive Rewards during these Prime times.",
+    "growthhappensanytimebutthesehoursoffersomethingspecial": "Growth happens anytime, but these hours offer something special.",
+    "gotit": "Got It"  
+  },
+    "tuition": {
+    "viewqa": "View Q/A",
+    "bookback": "Book Back",
+    "mind2matter": "Mind 2 Matter",
+    "unit": "UNIT",
+    "pages": "Pages",
+    "chapters": "Chapters",
+    "attemptsRemaining": "Attempts Remaining",
+    "subject": "Subject"
+  },
+  "skilldevelopment":{
+    "nocourses": "No courses started yet",
+    "finalassessmentcertificate":"Final Assessment to earn your Certificate",
+    "topics": "Topics",
+    "back": "Back",
+    "audio": "Audio",
+    "of": "of",
+    "complete": "Complete",
+    "pdf": "PDF",
+    "resume":"Resume"
+  },
+  "wellness_sports": {
+    "search_location": "Find Your Location",
+    "please_select_your_location":"Please select your location",
+    "ok":"OK",
+    "select_location": "Select your Location",
+    "select_city":"Select City",
+    "select_area":"Select Area",
+    "submit":"Submit",
+    "submitting":"Submitting...",
+    "cancel":"Cancel",
+    "today":"Today",
+    "open":"Open",
+    "check_your_availability":"Check Your Availability",
+    "description": "Description",
+    "amenities":"Amenities",
+    "dayandtime":"Day & Time",
+    "timing":"Timing",
+    "shopClosed":"Shop Closed",
+    "please_review_yourbooking":"Please review your booking details before proceeding. By confirming, your request will be submitted.",
+    "confirmyourbooking":"Confirm your Booking",
+    "pleaseWait":"Please wait...",
+    "confirm":"Confirm",
+    "confirmwaiting":"Your booking is submitted. Please wait for confirmation!"
+  },
+  "yoga":{
+    "completed":"Completed",
+    "pending":"Pending"
+  },
+ "profile": {
+  "fullName": "Full Name",
+  "skilloreaRollNo": "Skillorea Roll No",
+  "emailId": "Email Id",
+  "mobileNumber": "Mobile Number",
+  "parentEmail": "Parent Email",
+  "parentMobileNumber": "Parent Mobile Number",
+  "schoolName": "School Name",
+  "grade": "Grade",
+  "medium": "Medium",
+  "board": "Board",
+  "status":"Status",
+  "copylink":"Copy Link",
+  "generateCode":"Generate Code",
+  "deleting":"Deleting...",
+  "deleteAccount":"Delete Account",
+  "deleteStudentAccount":"Delete Student Account",
+  "areyouSureYouWanttoDelete":"Are you sure you want to delete?",
+  "youCannotRecoverData":"You cannot recover the data after deleting.",
+  "delete":"Delete",
+  "close":"Close",
+  "holderName": "Holder Name",
+  "bankName": "Bank Name",
+  "bankAccountNumber": "Bank Account Number",
+  "ifscCode": "IFSC Code",
+  "branchName": "Branch Name",
+  "panImage": "Pan Image",
+  "aadharImages": "Aadhar Images",
+  "signatureImages": "Signature Images",
+  "viewImage": "View Image"
+  
+},
+"loginactivity":{
+  "prev":"Prev",
+  "next":"Next"
+},
+"rewards": {
+    "title": "Reward Point Calculations",
+    "subtitle": "Here's how you earn points with Skillorea. These points reward your learning and effort.",
+    "closeButton": "Close",
+    "categories": {
+      "testPerformance": {
+        "title": "Test Performance",
+        "baseText": "Scoring on tests earns",
+        "highlightText": "2 reward points",
+        "endText": "per mark."
+      },
+      "wellnessSports": {
+        "title": "Wellness & Sports",
+        "baseText": "Wellness and sports activities",
+        "highlightText": "grant 20 points as free credit."
+      },
+      "yoga": {
+        "title": "Yoga",
+        "baseText": "A yoga video competition",
+        "highlightText1": "earns 20 points",
+        "middleText": ", and answering 5 questions correctly gives",
+        "highlightText2": "25 points."
+      },
+      "onTimeLogins": {
+        "title": "On-Time Logins",
+        "baseText": "Logging in daily between 5:30–5:40 pm earns 20 points each time and a free 1-day pass; the 60th login in a month provides a",
+        "highlightText": "500-point bonus."
+      },
+      "skillDevelopment": {
+        "title": "Skill Development",
+        "baseText": "Completing a skill development course",
+        "highlightText": "earns 1000 points."
+      },
+      "contentSharing": {
+        "title": "Content Sharing",
+        "baseText": "The first share of content",
+        "highlightText1": "earns 25 points",
+        "middleText": ", and the first successful registration",
+        "highlightText2": "earns 5000 points."
+      },
+      "revisionBonus": {
+        "title": "Revision Bonus",
+        "baseText": "Points are added for revision based on marks",
+        "highlightText": "across 3 attempts",
+        "endText": "; the highest score's points count."
+      }
+    }
+  },
+    "withdraw": {
+    "title": "Withdraw Reward Points",
+    "totalRewardPoints": "Your Total Reward points",
+    "enterRewardPoints": "Enter Reward Points",
+    "placeholder": "Enter",
+    "description": "Enter the number of reward points you want to convert into cash.",
+    "conversionRate": "1 Reward point = 1 Indian Rupee",
+    "youWillGet": "You will get :",
+    "currency": "Rs.",
+    "savedAccount": "Saved Account",
+    "addPaymentMethod": "+ Add Payment Method",
+    "withdrawButton": "Withdraw"
+  },
+  "logout":{
+    "cancel":"Cancel",
+    "loggingOut":"Logging Out...",
+    "confirmLogout":"Confirm, Logout!"
+  },
+  "dashboard":{
+    "you":"YOU",
+    "rank":"RANK",
+    "good": "Good",
+  "average": "Average",
+  "excellent": "Excellent"
+  }
+
+
+}
+
+

@@ -1,0 +1,58 @@
+/* yoga.css */
+
+.yoga-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.yoga-pagination-info {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.yoga-pagination-buttons {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.yoga-pagination-buttons .btn {
+  min-width: 40px;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+
+.yoga-pagination-buttons .btn-primary {
+  background-color: #170645;
+  border-color: #170645;
+  color: #fff;
+  font-weight: 600;
+}
+
+.yoga-pagination-buttons .btn-outline-primary {
+  background-color: #fff;
+  border-color: #170645;
+  color: #170645;
+}
+
+.yoga-pagination-buttons .btn-outline-primary:hover {
+  background-color: #170645;
+  color: #fff;
+}
+
+.yoga-pagination-buttons .btn-outline-secondary {
+  background-color: #fff;
+  border-color: #ccc;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.yoga-pagination-buttons .btn.disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
